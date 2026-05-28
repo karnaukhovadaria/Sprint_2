@@ -7,15 +7,13 @@ public class Apple extends Food {
 private String colour;
 
 public Apple(int amount, double price, String colour) {
-    super(amount, price);
+    super(amount, price, true);
     this.colour = colour;
     this.isVegeterian = true;
 }
-public String getColour() {
-    return colour;
-}
+
 @Override
-    public double getDiscount() {
+public double getDiscount() {
     if (Colour.RED.equals(colour)) {
 return Discount.RED_APPLE_DISCOUNT;
     }
